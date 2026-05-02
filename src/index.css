@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #003566;
+  --secondary: #8fc9ff;
+  --secondary-400: #153659;
+}
+
+@theme {
+  --breakpoint-2xl: 1536px;
+  --breakpoint-xxl: 1440px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-xlx: 1240px;
+  --breakpoint-1040: 1040px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-md: 768px;
+  --breakpoint-sm: 640px;
+  --breakpoint-1140: 1140px;
+  --breakpoint-1080: 1080px;
+  --breakpoint-997: 997px;
+  --breakpoint-887: 887px;
+  --breakpoint-860: 860px;
+  --breakpoint-840: 840px;
+  --breakpoint-768: 768px;
+  --breakpoint-640: 640px;
+  --breakpoint-540: 540px;
+  --breakpoint-576: 576px;
+  --breakpoint-480: 480px;
+  --breakpoint-390: 390px;
+  --breakpoint-380: 380px;
+  --breakpoint-375: 375px;
+  --breakpoint-360: 360px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-inter: "Inter", sans-serif;
+
+  --color-primary: var(--primary);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-100: #eff6fe;
+  --color-secondary-400: var(--secondary-400);
+
+  --color-light-500: rgba(255, 255, 255, 1);
+  --color-light-400: #b6b6b6;
+  --color-light-300: #c9c9c9;
+  --color-light-200: #e5e5e5;
+  --color-light-100: #f6f6f6;
+
+  --color-dark-500: rgba(0, 0, 0, 1);
+
+  --color-gray-600: #242424;
+  --color-gray-400: #404040;
+  --color-gray-300: #818181;
+
+  --color-main: #000b14;
+}
+
+@layer base {
+  .section-space {
+    @apply px-4 md:px-5 lg:px-12 1040:px-14 1080:px-16 1140:px-20;
+  }
+}
+
+body {
+  /* color: ; */
+  font-family: var(--font-inter), sans-serif;
+}

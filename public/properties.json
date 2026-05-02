@@ -1,0 +1,200 @@
+{
+  "message": "Property data updated with 14 real property images",
+  "properties": [
+    {
+      "id": 1,
+      "title": "Modern 3 Bedroom Apartment",
+      "price": "₦45,000,000",
+      "location": "Lekki, Lagos",
+      "status": "available",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/164522/pexels-photo-164522.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 2,
+      "title": "Luxury 5 Bedroom Detached Duplex",
+      "price": "₦120,000,000",
+      "location": "Ikoyi, Lagos",
+      "status": "sold",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/34591377/pexels-photo-34591377.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 3,
+      "title": "Cozy 2 Bedroom Flat",
+      "price": "₦25,000,000",
+      "location": "Yaba, Lagos",
+      "status": "available",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/33471648/pexels-photo-33471648.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 4,
+      "title": "4 Bedroom Terrace House",
+      "price": "₦65,000,000",
+      "location": "Ajah, Lagos",
+      "status": "under-review",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/29174529/pexels-photo-29174529.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 5,
+      "title": "Spacious Bungalow",
+      "price": "₦38,000,000",
+      "location": "Abuja",
+      "status": "available",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/14468094/pexels-photo-14468094.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 6,
+      "title": "Luxury Penthouse Suite",
+      "price": "₦200,000,000",
+      "location": "Victoria Island, Lagos",
+      "status": "sold",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/31656153/pexels-photo-31656153.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 7,
+      "title": "Affordable Studio Apartment",
+      "price": "₦12,000,000",
+      "location": "Surulere, Lagos",
+      "status": "available",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/35903941/pexels-photo-35903941.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 8,
+      "title": "Executive 4 Bedroom Duplex",
+      "price": "₦85,000,000",
+      "location": "Chevron, Lagos",
+      "status": "under-review",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/35707773/pexels-photo-35707773.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 9,
+      "title": "Waterfront Villa",
+      "price": "₦300,000,000",
+      "location": "Banana Island, Lagos",
+      "status": "available",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/34281368/pexels-photo-34281368.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 10,
+      "title": "3 Bedroom Family House",
+      "price": "₦50,000,000",
+      "location": "Ikeja, Lagos",
+      "status": "sold",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/16495231/pexels-photo-16495231.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 11,
+      "title": "Contemporary Smart Home",
+      "price": "₦150,000,000",
+      "location": "Lekki Phase 1, Lagos",
+      "status": "available",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/19542237/pexels-photo-19542237.jpeg"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Serviced 1 Bedroom Apartment",
+      "price": "₦18,000,000",
+      "location": "Maryland, Lagos",
+      "status": "under-review",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/6093742/pexels-photo-6093742.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 13,
+      "title": "Beachfront Property",
+      "price": "₦220,000,000",
+      "location": "Epe, Lagos",
+      "status": "available",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/8319763/pexels-photo-8319763.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    },
+    {
+      "id": 14,
+      "title": "Minimalist 2 Bedroom Condo",
+      "price": "₦35,000,000",
+      "location": "Gbagada, Lagos",
+      "status": "sold",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://images.pexels.com/photos/3845078/pexels-photo-3845078.jpeg"
+        }
+      ],
+      "features": ["4 Beds", "2 Bathrooms", "245m"]
+    }
+  ]
+}
